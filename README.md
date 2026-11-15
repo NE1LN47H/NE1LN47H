@@ -1,7 +1,7 @@
-# Hi there myself Neilnath👋
+# Hi there myself Neilnath
 # Full stack developer
 
-## 💻 Tech Stack
+##  Tech Stack
 
 <details open>
 <summary><b>Languages</b></summary>
