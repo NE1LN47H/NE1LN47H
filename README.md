@@ -1,5 +1,5 @@
 # Hi there myself Neilnath
-# Full stack developer
+# AI Full stack developer
 
 ##  Tech Stack
 
