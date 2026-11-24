@@ -1,4 +1,4 @@
-# Hi there myself Neilnath
+# Hi there!! I'm Neilnath
 # AI Full stack developer
 
 ##  Tech Stack
