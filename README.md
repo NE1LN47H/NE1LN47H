@@ -20,12 +20,12 @@
 
 <img src="https://img.shields.io/badge/PLAYER-ONE-E63946?style=for-the-badge&labelColor=121826" alt="player"/>
 <img src="https://img.shields.io/badge/STATUS-ONLINE-2EC4B6?style=for-the-badge&labelColor=121826" alt="status"/>
-<img src="https://img.shields.io/badge/LIVES-%E2%99%A5%20%E2%99%A5%20%E2%99%A5-FFD166?style=for-the-badge&labelColor=121826" alt="lives"/>
+<img src="https://img.shields.io/badge/LIVES-X3-FFD166?style=for-the-badge&labelColor=121826" alt="lives"/>
 
 <br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=neilnath&color=E63946&style=for-the-badge&label=PROFILE+VIEWS&labelColor=121826)
-![GitHub followers](https://img.shields.io/github/followers/neilnath?style=for-the-badge&color=2EC4B6&labelColor=121826&label=FOLLOWERS)
+![Profile Views](https://komarev.com/ghpvc/?username=NE1LN47H&color=E63946&style=for-the-badge&label=PROFILE+VIEWS&labelColor=121826)
+![GitHub followers](https://img.shields.io/github/followers/NE1LN47H?style=for-the-badge&color=2EC4B6&labelColor=121826&label=FOLLOWERS)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:E63946,100:121826&height=6&width=1000" alt="pixel divider"/>
 
@@ -33,7 +33,7 @@
 
 <br/>
 
-## 🕹️ PLAYER STATS
+## PLAYER STATS
 
 ```ini
 > LOADING PLAYER_DATA.exe ...
@@ -41,15 +41,15 @@
 [CLASS]      AI Full Stack Developer
 [FOCUS]      Scalable Apps · RAG pipelines · AI applications
 
-> PRESS START TO SCROLL DOWN ▼
+> PRESS START TO SCROLL DOWN
 ```
 
 <br/>
 
-## 🧩 INVENTORY — TECH STACK
+## INVENTORY — TECH STACK
 
 <details open>
-<summary><b>👾 LANGUAGES</b></summary>
+<summary><b>LANGUAGES</b></summary>
 <br>
 
 <p align="left">
@@ -65,7 +65,7 @@
 </details>
 
 <details open>
-<summary><b>🎮 FRAMEWORKS & LIBRARIES</b></summary>
+<summary><b>FRAMEWORKS & LIBRARIES</b></summary>
 <br>
 
 <p align="left">
@@ -83,7 +83,7 @@
 </details>
 
 <details open>
-<summary><b>📦 BUILD TOOLS & PACKAGE MANAGERS</b></summary>
+<summary><b>BUILD TOOLS & PACKAGE MANAGERS</b></summary>
 <br>
 
 <p align="left">
@@ -94,7 +94,7 @@
 </details>
 
 <details open>
-<summary><b>🗄️ DATABASES</b></summary>
+<summary><b>DATABASES</b></summary>
 <br>
 
 <p align="left">
@@ -106,7 +106,7 @@
 </details>
 
 <details open>
-<summary><b>🛰️ HOSTING & DEPLOYMENT</b></summary>
+<summary><b>HOSTING & DEPLOYMENT</b></summary>
 <br>
 
 <p align="left">
@@ -117,7 +117,7 @@
 </details>
 
 <details open>
-<summary><b>🔧 VERSION CONTROL</b></summary>
+<summary><b>VERSION CONTROL</b></summary>
 <br>
 
 <p align="left">
@@ -135,18 +135,29 @@
 
 <br/>
 
-## 🏆 HIGH SCORES — GITHUB STATS
+## HIGH SCORES — GITHUB STATS
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=neilnath&show_icons=true&theme=dark&hide_border=true&bg_color=121826&title_color=E63946&icon_color=2EC4B6&text_color=FFFFFF" alt="GitHub Stats" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=neilnath&theme=dark&hide_border=true&background=121826&ring=E63946&fire=FFD166&currStreakLabel=2EC4B6&sideLabels=FFFFFF" alt="GitHub Streak" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=NE1LN47H&show_icons=true&theme=dark&hide_border=true&bg_color=121826&title_color=E63946&icon_color=2EC4B6&text_color=FFFFFF" alt="GitHub Stats" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=NE1LN47H&theme=dark&hide_border=true&background=121826&ring=E63946&fire=FFD166&currStreakLabel=2EC4B6&sideLabels=FFFFFF" alt="GitHub Streak" height="165"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=neilnath&layout=compact&theme=dark&hide_border=true&bg_color=121826&title_color=E63946" alt="Top Languages" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NE1LN47H&layout=compact&theme=dark&hide_border=true&bg_color=121826&title_color=E63946" alt="Top Languages" height="165"/>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=neilnath&theme=react-dark&bg_color=121826&color=2EC4B6&line=E63946&point=FFD166&hide_border=true" alt="Activity Graph" width="90%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=NE1LN47H&theme=react-dark&bg_color=121826&color=2EC4B6&line=E63946&point=FFD166&hide_border=true" alt="Activity Graph" width="90%"/>
+
+</div>
+
+<br/>
+
+## THE GRID — LIVE CONTRIBUTION SNAKE
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/NE1LN47H/NE1LN47H/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" alt="contribution snake (dark)" width="100%"/>
+<img src="https://raw.githubusercontent.com/NE1LN47H/NE1LN47H/output/github-contribution-grid-snake.svg#gh-light-mode-only" alt="contribution snake (light)" width="100%"/>
 
 </div>
 
@@ -158,7 +169,7 @@
 
 <br/>
 
-## 🎯 CONTINUE? — CONNECT WITH ME
+## CONTINUE? — CONNECT WITH ME
 
 <div align="center">
 
