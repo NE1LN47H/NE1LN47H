@@ -39,11 +39,7 @@
 > LOADING PLAYER_DATA.exe ...
 
 [CLASS]      AI Full Stack Developer
-[FOCUS]      Scalable web apps · static sites · technical SEO
-[GUILD]      Architecture & construction firm clients
-[QUEST]      Shipping pixel-perfect, performant Next.js builds
-[WEAPON]     JavaScript + Next.js combo (critical hit: +SEO dmg)
-[EASTER EGG] Clean code AND pixel-perfect pixels 🎯
+[FOCUS]      Scalable Apps · RAG pipelines · AI applications
 
 > PRESS START TO SCROLL DOWN ▼
 ```
