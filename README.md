@@ -12,11 +12,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:121826,100:E63946&height=6&width=1000" alt="pixel divider"/>
 
-<br/>
-
-<img src="./assets/avatar.png" width="180" alt="Neilnath pixel avatar" style="border-radius:50%;"/>
-
-<br/>
 
 <!-- Retro pixel typing header -->
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3000&pause=1200&color=E63946&background=121826&center=true&vCenter=true&width=750&height=100&lines=HELLO+WORLD...;I'M+NEILNATH;AI+FULL+STACK+DEV;INSERT+COIN+TO+CONTINUE" alt="Typing SVG"/>
