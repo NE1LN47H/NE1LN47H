@@ -1,190 +1,211 @@
-<!--
-  ███╗   ██╗███████╗██╗██╗     ███╗   ██╗ █████╗ ████████╗██╗  ██╗
-  ████╗  ██║██╔════╝██║██║     ████╗  ██║██╔══██╗╚══██╔══╝██║  ██║
-  ██╔██╗ ██║█████╗  ██║██║     ██╔██╗ ██║███████║   ██║   ███████║
-  ██║╚██╗██║██╔══╝  ██║██║     ██║╚██╗██║██╔══██║   ██║   ██╔══██║
-  ██║ ╚████║███████╗██║███████╗██║ ╚████║██║  ██║   ██║   ██║  ██║
-  ╚═╝  ╚═══╝╚══════╝╚═╝╚══════╝╚═╝  ╚═══╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝
-  GitHub Profile README — Pixel Avatar Edition
--->
+ <div align="center">
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1020,50:E63946,100:0B1020&height=8&section=header" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:121826,100:E63946&height=6&width=1000" alt="pixel divider"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=1000&color=E63946&center=true&vCenter=true&width=850&height=100&lines=HELLO%2C+WORLD.;I'M+NEIL+NATH.;FULL-STACK+DEVELOPER.;BUILDING+SOFTWARE+THAT+SCALES.;EXPLORING+THE+WORLD+OF+AI." alt="Typing introduction" />
 
+<h3>FULL-STACK DEVELOPER | AI ENGINEERING | SOFTWARE ARCHITECTURE</h3>
 
-<!-- Retro pixel typing header -->
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3000&pause=1200&color=E63946&background=121826&center=true&vCenter=true&width=750&height=100&lines=HELLO+WORLD...;I'M+NEILNATH;AI+FULL+STACK+DEV;INSERT+COIN+TO+CONTINUE" alt="Typing SVG"/>
+<p>
+Building applications, exploring intelligent systems, and turning ideas into working software.
+</p>
 
-<br/>
-
-<img src="https://img.shields.io/badge/PLAYER-ONE-E63946?style=for-the-badge&labelColor=121826" alt="player"/>
-<img src="https://img.shields.io/badge/STATUS-ONLINE-2EC4B6?style=for-the-badge&labelColor=121826" alt="status"/>
-<img src="https://img.shields.io/badge/LIVES-X3-FFD166?style=for-the-badge&labelColor=121826" alt="lives"/>
+<img src="https://img.shields.io/badge/PLAYER-01-E63946?style=for-the-badge&labelColor=0B1020" />
+<img src="https://img.shields.io/badge/STATUS-BUILDING-2EC4B6?style=for-the-badge&labelColor=0B1020" />
+<img src="https://img.shields.io/badge/MODE-CREATIVE-FFD166?style=for-the-badge&labelColor=0B1020" />
 
 <br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=NE1LN47H&color=E63946&style=for-the-badge&label=PROFILE+VIEWS&labelColor=121826)
-![GitHub followers](https://img.shields.io/github/followers/NE1LN47H?style=for-the-badge&color=2EC4B6&labelColor=121826&label=FOLLOWERS)
+<a href="https://github.com/NE1LN47H">
+<img src="https://komarev.com/ghpvc/?username=NE1LN47H&style=for-the-badge&color=E63946&label=PROFILE+VISITORS" />
+</a>
+<a href="https://github.com/NE1LN47H?tab=followers">
+<img src="https://img.shields.io/github/followers/NE1LN47H?style=for-the-badge&color=2EC4B6&labelColor=0B1020&label=FOLLOWERS" />
+</a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E63946,100:121826&height=6&width=1000" alt="pixel divider"/>
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1020,100:2EC4B6&height=3&section=header" width="100%" />
 
 </div>
 
-<br/>
+## `01` — PLAYER PROFILE
 
-## PLAYER STATS
+```yaml
+name: Neil Nath
+username: NE1LN47H
+role: Full-Stack Developer
 
-```ini
-> LOADING PLAYER_DATA.exe ...
+primary_stack:
+  - JavaScript
+  - TypeScript
+  - Node.js
+  - React
+  - Next.js
 
-[CLASS]      AI Full Stack Developer
-[FOCUS]      Scalable Apps · RAG pipelines · AI applications
+also_exploring:
+  - Artificial Intelligence
+  - Retrieval-Augmented Generation
+  - AI Application Engineering
+  - .NET / C#
+  - System Design
+  - DevOps & Cloud Infrastructure
 
-> PRESS START TO SCROLL DOWN
+philosophy: "Learn. Build. Break. Improve. Repeat."
 ```
 
-<br/>
+I enjoy building full-stack applications, designing backend systems, experimenting with AI-powered solutions, and understanding how software works under the hood.
 
-## INVENTORY — TECH STACK
+My primary development ecosystem revolves around JavaScript and the Node.js ecosystem, with an additional interest in the .NET platform and modern AI engineering.
 
-<details open>
-<summary><b>LANGUAGES</b></summary>
-<br>
+## `02` — TECH ARSENAL
 
-<p align="left">
-<img src="https://img.shields.io/badge/javascript-121826.svg?style=for-the-badge&logo=javascript&logoColor=FFD166" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/c-121826.svg?style=for-the-badge&logo=c&logoColor=2EC4B6" alt="C"/>
-<img src="https://img.shields.io/badge/c%23-121826.svg?style=for-the-badge&logo=csharp&logoColor=E63946" alt="C#"/>
-<img src="https://img.shields.io/badge/python-121826.svg?style=for-the-badge&logo=python&logoColor=2EC4B6" alt="Python"/>
-<img src="https://img.shields.io/badge/html5-121826.svg?style=for-the-badge&logo=html5&logoColor=E63946" alt="HTML5"/>
-<img src="https://img.shields.io/badge/css3-121826.svg?style=for-the-badge&logo=css3&logoColor=2EC4B6" alt="CSS3"/>
-<img src="https://img.shields.io/badge/bash_script-121826.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFD166" alt="Bash"/>
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=js,ts,cs,python,c,bash&theme=dark" />
 </p>
 
-</details>
+### Frontend Development
 
-<details open>
-<summary><b>FRAMEWORKS & LIBRARIES</b></summary>
-<br>
-
-<p align="left">
-<img src="https://img.shields.io/badge/react-121826.svg?style=for-the-badge&logo=react&logoColor=2EC4B6" alt="React"/>
-<img src="https://img.shields.io/badge/vue.js-121826.svg?style=for-the-badge&logo=vuedotjs&logoColor=2EC4B6" alt="Vue.js"/>
-<img src="https://img.shields.io/badge/next%20js-121826?style=for-the-badge&logo=next.js&logoColor=FFFFFF" alt="Next.js"/>
-<img src="https://img.shields.io/badge/Nuxt-121826?style=for-the-badge&logo=nuxtdotjs&logoColor=2EC4B6" alt="Nuxt.js"/>
-<img src="https://img.shields.io/badge/node.js-121826?style=for-the-badge&logo=node.js&logoColor=2EC4B6" alt="NodeJS"/>
-<img src="https://img.shields.io/badge/.NET-121826?style=for-the-badge&logo=dotnet&logoColor=E63946" alt=".NET"/>
-<img src="https://img.shields.io/badge/flask-121826.svg?style=for-the-badge&logo=flask&logoColor=FFFFFF" alt="Flask"/>
-<img src="https://img.shields.io/badge/framework7-121826.svg?style=for-the-badge&logo=framework7&logoColor=E63946" alt="Framework7"/>
-<img src="https://img.shields.io/badge/Ionic-121826.svg?style=for-the-badge&logo=Ionic&logoColor=2EC4B6" alt="Ionic"/>
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite&theme=dark" />
 </p>
 
-</details>
+### Backend Development
 
-<details open>
-<summary><b>BUILD TOOLS & PACKAGE MANAGERS</b></summary>
-<br>
-
-<p align="left">
-<img src="https://img.shields.io/badge/vite-121826.svg?style=for-the-badge&logo=vite&logoColor=FFD166" alt="Vite"/>
-<img src="https://img.shields.io/badge/NPM-121826.svg?style=for-the-badge&logo=npm&logoColor=E63946" alt="NPM"/>
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,dotnet,flask&theme=dark" />
 </p>
 
-</details>
+### Databases & Storage
 
-<details open>
-<summary><b>DATABASES</b></summary>
-<br>
-
-<p align="left">
-<img src="https://img.shields.io/badge/mongodb-121826.svg?style=for-the-badge&logo=mongodb&logoColor=2EC4B6" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/mysql-121826.svg?style=for-the-badge&logo=mysql&logoColor=2EC4B6" alt="MySQL"/>
-<img src="https://img.shields.io/badge/postgresql-121826.svg?style=for-the-badge&logo=postgresql&logoColor=2EC4B6" alt="PostgreSQL"/>
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,sqlite&theme=dark" />
 </p>
 
-</details>
+### DevOps & Development Tools
 
-<details open>
-<summary><b>HOSTING & DEPLOYMENT</b></summary>
-<br>
-
-<p align="left">
-<img src="https://img.shields.io/badge/vercel-121826.svg?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel"/>
-<img src="https://img.shields.io/badge/Render-121826.svg?style=for-the-badge&logo=render&logoColor=2EC4B6" alt="Render"/>
+<p>
+<img src="https://skillicons.dev/icons?i=docker,linux,git,github,githubactions,vscode,visualstudio&theme=dark" />
 </p>
 
-</details>
+### AI & Intelligent Systems
 
-<details open>
-<summary><b>VERSION CONTROL</b></summary>
-<br>
-
-<p align="left">
-<img src="https://img.shields.io/badge/git-121826.svg?style=for-the-badge&logo=git&logoColor=E63946" alt="Git"/>
-<img src="https://img.shields.io/badge/github-121826.svg?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+<p>
+<img src="https://img.shields.io/badge/RAG-121826?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/LLM_Applications-121826?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/AI_Integration-121826?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/Prompt_Engineering-121826?style=for-the-badge&logoColor=white" />
 </p>
 
-</details>
-
-<br/>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:121826,100:2EC4B6&height=6&width=1000" alt="pixel divider"/>
-</div>
-
-<br/>
-
-## HIGH SCORES — GITHUB STATS
+## `03` — SELECTED PROJECTS
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=NE1LN47H&show_icons=true&theme=dark&hide_border=true&bg_color=121826&title_color=E63946&icon_color=2EC4B6&text_color=FFFFFF" alt="GitHub Stats" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=NE1LN47H&theme=dark&hide_border=true&background=121826&ring=E63946&fire=FFD166&currStreakLabel=2EC4B6&sideLabels=FFFFFF" alt="GitHub Streak" height="165"/>
+<a href="https://github.com/NE1LN47H/makemyentry">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=NE1LN47H&repo=makemyentry&theme=dark&hide_border=true&bg_color=0B1020&title_color=E63946&icon_color=2EC4B6" />
+</a>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NE1LN47H&layout=compact&theme=dark&hide_border=true&bg_color=121826&title_color=E63946" alt="Top Languages" height="165"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NE1LN47H&theme=react-dark&bg_color=121826&color=2EC4B6&line=E63946&point=FFD166&hide_border=true" alt="Activity Graph" width="90%"/>
+<a href="https://github.com/NE1LN47H/edudemix">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=NE1LN47H&repo=edudemix&theme=dark&hide_border=true&bg_color=0B1020&title_color=E63946&icon_color=2EC4B6" />
+</a>
 
 </div>
 
-<br/>
+**Currently interested in building:**
 
-## THE GRID — LIVE CONTRIBUTION SNAKE
+- Scalable full-stack applications.
+- AI-powered applications and RAG pipelines.
+- Backend services and modular architectures.
+- Developer tools and reverse-engineering utilities.
+- Containerized applications and deployment workflows.
 
-<div align="center">
+<p align="center">
+<a href="https://github.com/NE1LN47H?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-E63946?style=for-the-badge&labelColor=0B1020" />
+</a>
+</p>
 
-<img src="https://raw.githubusercontent.com/NE1LN47H/NE1LN47H/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" alt="contribution snake (dark)" width="100%"/>
-<img src="https://raw.githubusercontent.com/NE1LN47H/NE1LN47H/output/github-contribution-grid-snake.svg#gh-light-mode-only" alt="contribution snake (light)" width="100%"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2EC4B6,100:121826&height=6&width=1000" alt="pixel divider"/>
-</div>
-
-<br/>
-
-## CONTINUE? — CONNECT WITH ME
+## `04` — GITHUB PERFORMANCE
 
 <div align="center">
 
-<a href="#"><img src="https://img.shields.io/badge/LINKEDIN-121826?style=for-the-badge&logo=linkedin&logoColor=2EC4B6" /></a>
-<a href="#"><img src="https://img.shields.io/badge/TWITTER-121826?style=for-the-badge&logo=twitter&logoColor=2EC4B6" /></a>
-<a href="#"><img src="https://img.shields.io/badge/PORTFOLIO-121826?style=for-the-badge&logo=vercel&logoColor=E63946" /></a>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=NE1LN47H&show_icons=true&hide_border=true&bg_color=0B1020&title_color=E63946&icon_color=2EC4B6&text_color=FFFFFF&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=NE1LN47H&theme=dark&hide_border=true&background=0B1020&ring=E63946&fire=FFD166&currStreakLabel=2EC4B6&sideLabels=FFFFFF" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/GAME%20OVER-PRESS%20F5%20TO%20CONTINUE-121826?style=for-the-badge&color=121826&labelColor=121826" alt="game over"/>
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NE1LN47H&layout=compact&hide_border=true&bg_color=0B1020&title_color=E63946&text_color=FFFFFF&langs_count=8" />
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=NE1LN47H&bg_color=0B1020&color=2EC4B6&line=E63946&point=FFD166&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" />
 
 </div>
 
-<br/>
+## `05` — CONTRIBUTION MATRIX
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E63946,100:121826&height=120&section=footer"/>
+
+<h3>THE GRID</h3>
+
+<p>Every contribution is another step forward.</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NE1LN47H/NE1LN47H/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NE1LN47H/NE1LN47H/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/NE1LN47H/NE1LN47H/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
+
+</div>
+
+## `06` — CURRENT OBJECTIVES
+
+```text
+[IN PROGRESS]
+
+> Deepening full-stack engineering skills
+> Exploring AI application architecture
+> Learning RAG systems and evaluation
+> Improving backend and database design
+> Exploring Linux, Docker and DevOps
+> Building practical open-source projects
+
+[MISSION]
+Build useful things. Understand the fundamentals.
+Never stop experimenting.
+```
+
+## `07` — ESTABLISH CONNECTION
+
+<div align="center">
+
+<a href="https://github.com/NE1LN47H">
+<img src="https://img.shields.io/badge/GITHUB-0B1020?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LINKEDIN-0B1020?style=for-the-badge&logo=linkedin&logoColor=2EC4B6" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2EC4B6,100:0B1020&height=3&section=footer" width="100%" />
+
+<h3>THANK YOU FOR VISITING</h3>
+
+```text
+SYSTEM MESSAGE: SESSION ACTIVE
+
+Keep building.
+Keep learning.
+Keep pushing boundaries.
+
+[ END OF TRANSMISSION ]
+```
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E63946,100:0B1020&height=130&section=footer" width="100%" />
+
 </div>
