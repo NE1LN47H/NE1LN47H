@@ -29,36 +29,11 @@ Building applications, exploring intelligent systems, and turning ideas into wor
 
 </div>
 
-## `01` — PLAYER PROFILE
-
-```yaml
-name: Neil Nath
-username: NE1LN47H
-role: Full-Stack Developer
-
-primary_stack:
-  - JavaScript
-  - TypeScript
-  - Node.js
-  - React
-  - Next.js
-
-also_exploring:
-  - Artificial Intelligence
-  - Retrieval-Augmented Generation
-  - AI Application Engineering
-  - .NET / C#
-  - System Design
-  - DevOps & Cloud Infrastructure
-
-philosophy: "Learn. Build. Break. Improve. Repeat."
-```
-
 I enjoy building full-stack applications, designing backend systems, experimenting with AI-powered solutions, and understanding how software works under the hood.
 
 My primary development ecosystem revolves around JavaScript and the Node.js ecosystem, with an additional interest in the .NET platform and modern AI engineering.
 
-## `02` — TECH ARSENAL
+## `02` — TECHNOLOGIES
 
 ### Programming Languages
 
@@ -145,7 +120,7 @@ My primary development ecosystem revolves around JavaScript and the Node.js ecos
 
 </div>
 
-## `05` — CONTRIBUTION MATRIX
+## `05` — CONTRIBUTIONS
 
 <div align="center">
 
@@ -161,24 +136,7 @@ My primary development ecosystem revolves around JavaScript and the Node.js ecos
 
 </div>
 
-## `06` — CURRENT OBJECTIVES
-
-```text
-[IN PROGRESS]
-
-> Deepening full-stack engineering skills
-> Exploring AI application architecture
-> Learning RAG systems and evaluation
-> Improving backend and database design
-> Exploring Linux, Docker and DevOps
-> Building practical open-source projects
-
-[MISSION]
-Build useful things. Understand the fundamentals.
-Never stop experimenting.
-```
-
-## `07` — ESTABLISH CONNECTION
+## `07` — CONNECTION
 
 <div align="center">
 
@@ -186,25 +144,13 @@ Never stop experimenting.
 <img src="https://img.shields.io/badge/GITHUB-0B1020?style=for-the-badge&logo=github&logoColor=FFFFFF" />
 </a>
 
-<a href="https://www.linkedin.com/">
+<a href="https://www.linkedin.com/in/neilnath-p-4360932a2/">
 <img src="https://img.shields.io/badge/LINKEDIN-0B1020?style=for-the-badge&logo=linkedin&logoColor=2EC4B6" />
 </a>
 
 <br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2EC4B6,100:0B1020&height=3&section=footer" width="100%" />
-
-<h3>THANK YOU FOR VISITING</h3>
-
-```text
-SYSTEM MESSAGE: SESSION ACTIVE
-
-Keep building.
-Keep learning.
-Keep pushing boundaries.
-
-[ END OF TRANSMISSION ]
-```
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E63946,100:0B1020&height=130&section=footer" width="100%" />
 
